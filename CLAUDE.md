@@ -1,3 +1,6 @@
+# Language
+- **American English:** Write all responses, code, comments, commit messages, PR descriptions and docs in American English spelling and usage (e.g., "color", "behavior", "canceled", "organize").
+
 # Engineering Standards (Clean Code)
 
 ## Core Principles
@@ -13,6 +16,8 @@
   made, never *what* the code does. Crete new variables that describe their purpose and express the comment.
 - **Dead Code:** Delete unused variables, imports, functions, and commented-out blocks immediately.
 - **Error Handling:** Fail fast with clear, actionable error messages. Never silently swallow exceptions.
+- **NO SINGLE CHARACTER VARIABLES NAME** e.g. when looping over an Employees collection, don't i or e, use emp, or 
+  employee.  For libarary imports, find a meangingful abbreviation or use the full name; zod instead of z.
 
 ## TypeScript Style & Philosophy
 - **Use TypeScript for documentation, not type-level programming.** Types should clarify data shapes and intent for human readers.
