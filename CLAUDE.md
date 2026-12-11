@@ -28,6 +28,7 @@
 
 
 ## Workflow & Testing
+- **TDD:** Build one behavior at a time. Write a test and see it fail for the expected reason, write just enough code to pass it, then refactor with the tests green. Never write code first and add its tests afterward.
 - **Tests:** Verify behavior and edge cases rather than implementation details. Keep tests fast, deterministic, and independent.
 - **Scope:** Make minimal, targeted changes. Refactor adjacent mess only when it directly blocks clean implementation.
 - **Verification:** Run the project's test suite and linter before considering any task complete.
@@ -39,3 +40,6 @@
 - **Verify, don't trust notes.** Check PR, branch and deploy state on GitHub rather than relying on handoff docs or earlier conversation, and do it before reporting that state.
 
 
+
+# Terminology
+- **Ubiquitous language vs. ontology:** Describe ubiquitous language as "natural-language definitions" ("informal definitions" in tight spaces like tables) and a domain or enterprise ontology as a "formal model". Frame the distinction as informal vs. formal semantics. Never call glossaries "prose".
